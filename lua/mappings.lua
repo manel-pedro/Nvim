@@ -19,8 +19,8 @@ map({ "n", "i", "v" }, "<C-s>", "<cmd> w <cr>")
 map("n", "gh", vim.lsp.buf.hover, { desc = "LSP show documentation of hovering" })
 
 -- move in visual lines
-map("n", "gj", "j")
-map("n", "gk", "k")
+map("n", "j", "gj")
+map("n", "k", "gk")
 -- show error
 --
 map("n", "gl", vim.diagnostic.open_float, { desc = "LSP show line diagnostic" })
